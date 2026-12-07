@@ -9,7 +9,7 @@
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-Rewind?label=version&include_prereleases&color=orange)
 ![Platform](https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
-[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/Rewind/fr/)
+[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/rewind/)
 [![App Store](https://img.shields.io/badge/App%20Store-disponible-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-rewind/id6823202444)
 
 </div>
@@ -73,7 +73,7 @@ Logiciel dédié
 <div align="center">
 
 Retrouvez toutes les informations, captures d'écran et le détail des fonctionnalités sur la page officielle du logiciel :
-**[corp.akra13.fr/softs/Rewind](https://corp.akra13.fr/softs/Rewind/fr/)**
+**[corp.akra13.fr/produits/rewind/](https://corp.akra13.fr/produits/rewind/)**
 
 </div>
 

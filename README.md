@@ -7,7 +7,7 @@
 **Capturez vos meilleurs moments de jeu en 4K/120 FPS, avec support HDR complet.**
 
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-Rewind?label=version&include_prereleases&color=orange)
-![Platform](https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS-blue)
+![Platform](https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
 [![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/rewind/)
 [![App Store](https://img.shields.io/badge/App%20Store-disponible-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-rewind/id6823202444)
@@ -35,14 +35,14 @@ Disponible sur le **Web**, sur **Windows**, ainsi que sur **macOS**, **iOS** et 
 - **Raccourcis universels :** assignation de touches sur mesure pour clavier et manettes (via XInput).
 - **Éditeur vidéo intégré :** outils de découpe rapides et effets de fondus (vidéo et audio) directement dans l'application.
 - **Sauvegarde Cloud :** upload de vos meilleurs clips sur nos serveurs (2 Go inclus en gratuit, 50 Go en Premium).
-- **Multi-plateforme :** retrouvez AKR Rewind sur le Web, Windows, macOS, iOS et iPadOS.
+- **Multi-plateforme :** retrouvez AKR Rewind sur le Web, Windows, Linux, macOS, iOS et iPadOS.
 
 ## 📥 Téléchargement
 
 <div align="center">
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
 <div align="center">
 <h3>🌐 Sur le Web</h3>
 <a href="https://rewind.akra13.fr">👉 <b>Ouvrir AKR Rewind</b></a>
@@ -50,7 +50,7 @@ Disponible sur le **Web**, sur **Windows**, ainsi que sur **macOS**, **iOS** et 
 Aucune installation
 </div>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
 <div align="center">
 <h3>🖥️ Sur Windows</h3>
 <a href="https://dl.akra13.fr/AKRRewind">👉 <b>Télécharger AKR Rewind</b></a>
@@ -58,7 +58,17 @@ Aucune installation
 Logiciel dédié
 </div>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
+<div align="center">
+<h3>🐧 Sur Linux</h3>
+<a href="https://dl.akra13.fr/RewindLinuxAppImage"><b>AppImage</b></a> ·
+<a href="https://dl.akra13.fr/RewindLinuxDeb"><b>deb</b></a> ·
+<a href="https://dl.akra13.fr/RewindLinuxRpm"><b>rpm</b></a>
+<br><br>
+x86_64, ou <a href="#-installer-sous-linux">en une commande</a>
+</div>
+</td>
+<td width="25%" align="center" valign="top">
 <div align="center">
 <h3> Sur l'App Store</h3>
 <a href="https://apps.apple.com/app/akr-rewind/id6823202444">👉 <b>Télécharger sur l'App Store</b></a>
@@ -76,6 +86,16 @@ Retrouvez toutes les informations, captures d'écran et le détail des fonctionn
 **[corp.akra13.fr/produits/rewind/](https://corp.akra13.fr/produits/rewind/)**
 
 </div>
+
+## 🐧 Installer sous Linux
+
+Dans un terminal :
+
+```bash
+curl -fsSL https://dl.akra13.fr/RewindLinux | bash
+```
+
+Le script choisit le paquet adapté à votre distribution (deb, rpm ou AppImage), vérifie son empreinte et l'installe. Les mises à jour arrivent ensuite d'elles-mêmes dans le logiciel.
 
 ## ℹ️ À propos d'AKR Corp
 
